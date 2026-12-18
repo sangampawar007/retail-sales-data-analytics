@@ -70,3 +70,7 @@ Completed as a practical learning and business simulation project.
 B.Tech Information Technology Student
 
 Interested in Data Analytics, Data Science, and Business Intelligence.
+
+## Dashboard Preview
+
+![Retail Sales Dashboard](Retail%20sales%20analysis.webp)
