@@ -73,4 +73,4 @@ Interested in Data Analytics, Data Science, and Business Intelligence.
 
 ## Dashboard Preview
 
-![Retail Sales Dashboard](Retail%20sales%20analysis.webp)
+![Retail Sales Dashboard](./Retail%20sales%20analysis.png)
